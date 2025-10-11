@@ -68,6 +68,10 @@ input:checked + .slider:before {
     transition: background 0.3s ease;
 }
 
+.calculator {
+    max-width: 350px;
+}
+
 /* Display */
 .display input {
     width: 100%;
